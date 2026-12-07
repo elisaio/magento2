@@ -32,7 +32,7 @@
                 </field>
                 <field id="page_uid" translate="label" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>ID</label>
-                    <validate>required-entry validate-digits validate-greater-than-zero</validate>
+                    <validate>required-entry validate-alphanum</validate>
                     <depends>
                         <field id="active">1</field>
                     </depends>
